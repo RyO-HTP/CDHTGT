@@ -204,6 +204,8 @@ void triggerPedestrianMode() {
       setLight(HIGH, LOW, LOW, LOW, HIGH, LOW);
       updateDisplays(timerTransition, timerTransition);
     } else {
+      // Đang vàng: sau khi người đi bộ qua xong thì chuyển sang trục kế tiếp
+      resumePhase = (currentPhase == PHASE_NS_YELLOW) ? PHASE_EW_GREEN : PHASE_NS_GREEN;
       currentMode = MODE_PED_CROSSING;
       timerPed = PEDESTRIAN_TIME;
       setLight(HIGH, LOW, LOW, HIGH, LOW, LOW); 
