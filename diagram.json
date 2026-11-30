@@ -160,6 +160,27 @@
       "top": -425.8,
       "left": 806.4,
       "attrs": { "color": "yellow", "label": "EW -5s" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_force_red",
+      "top": -349,
+      "left": 720,
+      "attrs": { "color": "red", "label": "DO LUON" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_force_green",
+      "top": -349,
+      "left": 806.4,
+      "attrs": { "color": "green", "label": "XANH LUON" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn_normal",
+      "top": -272.2,
+      "left": 720,
+      "attrs": { "color": "blue", "label": "BINH THUONG" }
     }
   ],
   "connections": [
@@ -169,15 +190,15 @@
     [ "tm_n:DIO", "uno:2", "blue", [ "h9.6", "v-432", "h504.7" ] ],
     [ "tm_s:VCC", "uno:5V", "red", [] ],
     [ "tm_s:GND", "uno:GND.1", "black", [ "v38.4", "h-508.8", "v-902.4", "h892.5" ] ],
-    [ "tm_s:CLK", "uno:5", "orange", [ "h556.8", "v-864", "h-80.6" ] ],
+    [ "tm_s:CLK", "uno:3", "orange", [ "h556.8", "v-864", "h-61.6" ] ],
     [ "tm_s:DIO", "uno:4", "blue", [ "h547.2", "v-864", "h-61.5" ] ],
     [ "tm_w:VCC", "uno:5V", "red", [ "h19.2", "v-403.2", "h735.4" ] ],
     [ "tm_w:GND", "uno:GND.2", "black", [ "h28.8", "v297.6", "h744.9" ] ],
-    [ "tm_w:CLK", "uno:7", "orange", [ "v-652.8", "h783.6" ] ],
+    [ "tm_w:CLK", "uno:3", "orange", [ "v-652.8", "h821.8" ] ],
     [ "tm_w:DIO", "uno:6", "blue", [ "h9.6", "v-672", "h783.5" ] ],
     [ "tm_e:VCC", "uno:5V", "red", [ "h86.4", "h63.4" ] ],
     [ "tm_e:GND", "uno:GND.2", "black", [ "h67.2", "h92.1" ] ],
-    [ "tm_e:CLK", "uno:A1", "orange", [ "h207.3" ] ],
+    [ "tm_e:CLK", "uno:3", "orange", [ "h297.6", "v-624", "h-120" ] ],
     [ "tm_e:DIO", "uno:A0", "blue", [ "h9.6", "h188.2" ] ],
     [ "led_n_r:A", "uno:13", "red", [ "h2.2", "v-36", "h86.4", "v-441.6", "h364.4" ] ],
     [ "led_n_y:A", "uno:12", "yellow", [ "h3.8", "v-45.6", "h134.4", "v-441.6", "h364.3" ] ],
@@ -220,7 +241,13 @@
     [ "btn_inc_ew:1.l", "uno:0", "green", [ "v-86.4", "h-167.5" ] ],
     [ "btn_inc_ew:2.l", "uno:GND.2", "black", [ "v134.6", "h-253.5" ] ],
     [ "btn_dec_ew:1.l", "uno:1", "yellow", [ "h-19.2", "v-172.8", "h-157.8" ] ],
-    [ "btn_dec_ew:2.l", "uno:GND.2", "black", [ "v57.8", "h-253.5" ] ]
+    [ "btn_dec_ew:2.l", "uno:GND.2", "black", [ "v57.8", "h-253.5" ] ],
+    [ "btn_force_red:1.l", "uno:5", "red", [ "h-28.8", "v-259.2", "h-153.6" ] ],
+    [ "btn_force_red:2.l", "uno:GND.2", "black", [ "v-19", "h-157.5" ] ],
+    [ "btn_force_green:1.l", "uno:7", "green", [ "h-19.2", "v-268.8", "h-268.8" ] ],
+    [ "btn_force_green:2.l", "uno:GND.2", "black", [ "v-19", "h-253.5" ] ],
+    [ "btn_normal:1.l", "uno:A1", "cyan", [ "h-19.2", "v-96", "h-90.6" ] ],
+    [ "btn_normal:2.l", "uno:GND.2", "black", [ "v-95.8", "h-157.5" ] ]
   ],
   "dependencies": {}
 }
